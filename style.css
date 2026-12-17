@@ -55,3 +55,14 @@
 .visual-service-card p{font-size:.89rem;line-height:1.65;min-height:56px;margin:0 0 18px}
 .visual-service-card .text-link{color:#075b47;font-weight:800;font-size:.84rem}
 @media(max-width:640px){.visual-service-card>img{height:190px}.visual-service-card p{min-height:0}}
+
+.credentials-section{background:linear-gradient(135deg,#f6fbff,#fffdf7)}
+.credentials-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.credential-card{padding:29px;min-height:250px}
+.credential-card h3{margin:20px 0 12px}
+.credential-card p{font-size:.86rem;line-height:1.7}
+.check-row{min-height:44px}
+.check-row input{width:20px;height:20px;min-width:20px;min-height:20px}
+.consent input{width:24px;height:24px;min-width:24px;min-height:24px}
+@media(max-width:960px){.credentials-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.credentials-grid{grid-template-columns:1fr}.credential-card{min-height:0}}
